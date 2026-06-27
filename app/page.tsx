@@ -306,27 +306,16 @@ function TeensDashboard({ onNavigate }: { onNavigate: (tab: any) => void }) {
 
           <button
             onClick={() => setActiveTopic('relationships')}
-            className="relative rounded-2xl p-6 shadow-ambient hover:shadow-ambient-hover transition-all duration-300 flex-1 flex flex-col justify-center overflow-hidden group border border-outline-variant/20 text-left hover:-translate-y-1 transform"
+            className="bg-tertiary/10 rounded-2xl p-6 shadow-ambient hover:shadow-ambient-hover transition-all duration-300 flex-1 flex flex-col justify-center border border-tertiary/20 text-left hover:-translate-y-1 transform"
           >
-            <div className="absolute inset-0 z-0">
-               <Image 
-                 src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&q=80&w=600"
-                 alt="Relationships"
-                 fill
-                 className="object-cover opacity-30 group-hover:scale-105 transition-transform duration-700"
-               />
-               <div className="absolute inset-0 bg-surface/80 backdrop-blur-sm"></div>
+            <div className="w-12 h-12 rounded-xl bg-tertiary-container flex items-center justify-center text-on-tertiary-container mb-4">
+              <Users size={24} />
             </div>
-            <div className="relative z-10">
-              <div className="w-12 h-12 rounded-xl bg-tertiary-container flex items-center justify-center text-on-tertiary-container mb-4">
-                <Users size={24} />
-              </div>
-              <h4 className="text-xl font-bold text-on-surface mb-2">Relationships</h4>
-              <p className="text-on-surface-variant text-sm leading-relaxed">
-                Navigating friendships, family dynamics, and healthy boundaries.
-              </p>
-              <span className="text-primary text-sm font-bold mt-3 flex items-center gap-1">Learn more <ArrowRight size={14} /></span>
-            </div>
+            <h4 className="text-xl font-bold text-on-surface mb-2">Relationships</h4>
+            <p className="text-on-surface-variant text-sm leading-relaxed">
+              Navigating friendships, family dynamics, and healthy boundaries.
+            </p>
+            <span className="text-primary text-sm font-bold mt-3 flex items-center gap-1">Learn more <ArrowRight size={14} /></span>
           </button>
         </div>
 
