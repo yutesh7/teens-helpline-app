@@ -2,6 +2,7 @@
 @import "tw-animate-css";
 
 @theme {
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
   --color-surface: #fbf9f8;
   --color-surface-dim: #dcd9d9;
   --color-surface-bright: #fbf9f8;

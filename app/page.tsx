@@ -184,21 +184,21 @@ function TeensDashboard({ onNavigate }: { onNavigate: (tab: any) => void }) {
       desc: 'Workout routines, active living tips, and understanding your body\'s needs.',
       detail: 'Physical activity is one of the most powerful tools for improving your mental health. Exercise releases endorphins, reduces cortisol (the stress hormone), and gives you a sense of achievement. You don\'t need a gym — even a 20-minute walk can lift your mood.',
       tips: ['Aim for at least 60 mins of movement daily', 'Try activities you enjoy — dance, sports, yoga', 'Exercise with a friend to stay motivated'],
-      color: '#e8f5e9', iconColor: 'text-[#2e7d32]', iconBg: 'bg-[#2e7d32]/10'
+      color: 'var(--color-secondary-container)', iconColor: 'text-on-secondary-container', iconBg: 'bg-secondary/20'
     },
     relationships: {
       icon: <Users size={32} />, title: 'Relationships',
       desc: 'Navigating friendships, family dynamics, and healthy boundaries.',
       detail: 'Healthy relationships are built on trust, respect, and open communication. It\'s normal for friendships to change as you grow. Setting boundaries — saying what you\'re comfortable with — is a sign of strength, not weakness. You deserve relationships that make you feel valued.',
       tips: ['Communicate your feelings honestly and kindly', 'It\'s okay to say no and set boundaries', 'If a relationship feels toxic, talk to a trusted adult'],
-      color: '#f3e5f5', iconColor: 'text-[#7b1fa2]', iconBg: 'bg-[#7b1fa2]/10'
+      color: 'var(--color-tertiary-container)', iconColor: 'text-on-tertiary-container', iconBg: 'bg-tertiary/20'
     },
     digital: {
       icon: <Smartphone size={32} />, title: 'Digital Life & Screen Time',
       desc: 'Balancing online activities, social media impact, and digital detox strategies.',
       detail: 'Social media can be a great tool for connection, but constant comparison and scrolling can hurt your self-esteem. Setting limits on screen time — especially before bed — can dramatically improve your sleep and mood. A healthy digital life means being intentional about how you use technology.',
       tips: ['Set a screen-free hour before bedtime', 'Unfollow accounts that make you feel bad about yourself', 'Take regular breaks using the 20-20-20 rule'],
-      color: '#e3f2fd', iconColor: 'text-[#1565c0]', iconBg: 'bg-[#1565c0]/10'
+      color: 'var(--color-primary-container)', iconColor: 'text-on-primary-container', iconBg: 'bg-primary/20'
     }
   };
 
@@ -209,7 +209,7 @@ function TeensDashboard({ onNavigate }: { onNavigate: (tab: any) => void }) {
         <button onClick={() => setActiveTopic(null)} className="mb-6 flex items-center gap-2 text-primary font-bold hover:underline">
           <ArrowRight className="rotate-180" size={16} /> Back to Teens Section
         </button>
-        <div className="rounded-3xl p-8 mb-8 shadow-ambient border border-outline-variant/10" style={{ background: `linear-gradient(135deg, white, ${topic.color})` }}>
+        <div className="rounded-3xl p-8 mb-8 shadow-ambient border border-outline-variant/10" style={{ background: `linear-gradient(135deg, var(--color-surface), ${topic.color})` }}>
           <div className={`w-20 h-20 rounded-3xl ${topic.iconBg} ${topic.iconColor} flex items-center justify-center mb-6`}>
             {topic.icon}
           </div>
@@ -268,7 +268,7 @@ function TeensDashboard({ onNavigate }: { onNavigate: (tab: any) => void }) {
           onClick={() => onNavigate('article')}
           className="md:col-span-2 relative h-[320px] md:h-[420px] rounded-2xl overflow-hidden group shadow-ambient hover:shadow-ambient-hover transition-all duration-300 transform hover:-translate-y-1 text-left block w-full"
         >
-          <div className="absolute inset-0 bg-[#596e5b]">
+          <div className="absolute inset-0 bg-secondary">
              <Image 
                src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=1200"
                alt="Meditation"
@@ -315,7 +315,7 @@ function TeensDashboard({ onNavigate }: { onNavigate: (tab: any) => void }) {
                  fill
                  className="object-cover opacity-30 group-hover:scale-105 transition-transform duration-700"
                />
-               <div className="absolute inset-0 bg-white/60 backdrop-blur-sm"></div>
+               <div className="absolute inset-0 bg-surface/80 backdrop-blur-sm"></div>
             </div>
             <div className="relative z-10">
               <div className="w-12 h-12 rounded-xl bg-tertiary-container flex items-center justify-center text-on-tertiary-container mb-4">
@@ -332,7 +332,7 @@ function TeensDashboard({ onNavigate }: { onNavigate: (tab: any) => void }) {
 
         <button
           onClick={() => setActiveTopic('digital')}
-          className="bg-primary-fixed/30 rounded-2xl p-6 shadow-ambient hover:shadow-ambient-hover transition-all duration-300 border border-primary-fixed text-left hover:-translate-y-1 transform"
+          className="bg-primary/10 rounded-2xl p-6 shadow-ambient hover:shadow-ambient-hover transition-all duration-300 border border-primary/20 text-left hover:-translate-y-1 transform"
         >
           <div className="w-12 h-12 rounded-xl bg-primary flex items-center justify-center text-white mb-4">
             <Smartphone size={24} />
@@ -447,7 +447,7 @@ function ArticleView({ onNavigate }: { onNavigate: (tab: any) => void }) {
             <p className="text-on-surface-variant text-sm mb-6">
               Take a quick, private 5-question quiz to see where your stress levels are today.
             </p>
-            <button onClick={() => onNavigate('quiz')} className="w-full bg-[#3a6a00] text-white py-3 rounded-xl font-semibold shadow-sm hover:bg-[#3a6a00]/90 transition-colors">
+            <button onClick={() => onNavigate('quiz')} className="w-full bg-secondary text-on-secondary py-3 rounded-xl font-semibold shadow-sm hover:bg-secondary/90 transition-colors">
               Start Quick Quiz
             </button>
           </div>
@@ -494,7 +494,7 @@ function KidsDashboard({ onNavigate }: { onNavigate: (tab: any) => void }) {
       desc: 'Discover how your thoughts and feelings work together.',
       detail: 'Your mind is incredible! It helps you think, dream, remember, and feel. When you understand how your brain works, you can make better decisions and feel more in control. Try taking slow deep breaths when you feel overwhelmed — it sends a signal to your brain to calm down!',
       tips: ['Notice what makes you feel happy or sad', 'Try counting to 10 when you feel angry', 'Talk to someone you trust when something is bothering you'],
-      color: '#e6f0fa', iconColor: 'text-[#1f73d1]', iconBg: 'bg-[#1f73d1]/10', exploreColor: 'text-[#1f73d1]'
+      color: 'var(--color-primary-container)', iconColor: 'text-on-primary-container', iconBg: 'bg-primary/20', exploreColor: 'text-on-primary-container'
     },
     {
       icon: <Heart size={32}/>,
@@ -502,7 +502,7 @@ function KidsDashboard({ onNavigate }: { onNavigate: (tab: any) => void }) {
       desc: 'Understand your emotions and find safe ways to express them.',
       detail: 'Everyone has feelings — happiness, sadness, anger, fear, and many more! Feelings are not good or bad, they just are. The important thing is how you handle them. Drawing, writing, or talking about your feelings are great ways to express yourself.',
       tips: ['Draw or color how you feel', 'Write in a feelings journal', 'Tell a trusted adult when you feel scared or sad'],
-      color: '#faf2e6', iconColor: 'text-[#c77a16]', iconBg: 'bg-[#c77a16]/10', exploreColor: 'text-[#c77a16]'
+      color: 'var(--color-tertiary-container)', iconColor: 'text-on-tertiary-container', iconBg: 'bg-tertiary/20', exploreColor: 'text-on-tertiary-container'
     },
     {
       icon: <Apple size={32}/>,
@@ -510,7 +510,7 @@ function KidsDashboard({ onNavigate }: { onNavigate: (tab: any) => void }) {
       desc: 'Fun ways to eat well, sleep tight, and stay active.',
       detail: 'Your body is amazing and it needs good fuel! Eating colorful fruits and veggies, sleeping 9-11 hours, and playing outside every day helps your brain and body grow strong. Small healthy habits add up to big differences!',
       tips: ['Eat a rainbow of fruits and vegetables', 'Get 9-11 hours of sleep every night', 'Play outside or exercise for 60 minutes a day'],
-      color: '#eefae6', iconColor: 'text-[#3a6a00]', iconBg: 'bg-[#3a6a00]/10', exploreColor: 'text-[#3a6a00]'
+      color: 'var(--color-secondary-container)', iconColor: 'text-on-secondary-container', iconBg: 'bg-secondary/20', exploreColor: 'text-on-secondary-container'
     },
     {
       icon: <Lock size={32}/>,
@@ -518,7 +518,7 @@ function KidsDashboard({ onNavigate }: { onNavigate: (tab: any) => void }) {
       desc: 'Important tips for staying safe at home and outside.',
       detail: 'Staying safe means knowing who to trust and what to do in different situations. You always have the right to say NO if something makes you feel uncomfortable. A trusted adult — like a parent, teacher, or school counselor — is always there to help you.',
       tips: ['Always tell a trusted adult where you are going', 'Never share your personal info online', 'Trust your gut — if something feels wrong, it probably is'],
-      color: '#fae6e6', iconColor: 'text-[#ba1a1a]', iconBg: 'bg-[#ba1a1a]/10', exploreColor: 'text-[#ba1a1a]'
+      color: 'var(--color-error-container)', iconColor: 'text-on-error-container', iconBg: 'bg-error/20', exploreColor: 'text-on-error-container'
     },
   ];
 
@@ -539,7 +539,7 @@ function KidsDashboard({ onNavigate }: { onNavigate: (tab: any) => void }) {
         <button onClick={() => setActiveCard(null)} className="mb-6 flex items-center gap-2 text-primary font-bold hover:underline">
           <ArrowRight className="rotate-180" size={16} /> Back to Kids Section
         </button>
-        <div className={`rounded-3xl p-8 mb-8 shadow-ambient`} style={{ background: `linear-gradient(135deg, white, ${card.color})` }}>
+        <div className={`rounded-3xl p-8 mb-8 shadow-ambient`} style={{ background: `linear-gradient(135deg, var(--color-surface), ${card.color})` }}>
           <div className={`w-20 h-20 rounded-3xl ${card.iconBg} ${card.iconColor} flex items-center justify-center mb-6`}>
             {card.icon}
           </div>
@@ -570,7 +570,7 @@ function KidsDashboard({ onNavigate }: { onNavigate: (tab: any) => void }) {
     <div className="p-4 sm:p-8 max-w-6xl mx-auto w-full animate-in fade-in slide-in-from-bottom-4 duration-500">
       
       {/* Hero Section */}
-      <div className="bg-[#1f73d1] rounded-3xl p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between relative overflow-hidden shadow-ambient mb-12 text-center md:text-left">
+      <div className="bg-primary rounded-3xl p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between relative overflow-hidden shadow-ambient mb-12 text-center md:text-left">
         <div className="relative z-10 max-w-lg text-white">
           <div className="bg-white/20 inline-block px-4 py-1.5 rounded-full text-sm font-semibold mb-4 md:mb-6 backdrop-blur-sm">
             For Ages 5-10
@@ -578,10 +578,10 @@ function KidsDashboard({ onNavigate }: { onNavigate: (tab: any) => void }) {
           <h2 className="text-4xl md:text-5xl font-bold mb-4 leading-tight">
             Your Safe Space for Emotional Well-being
           </h2>
-          <p className="text-base md:text-lg text-white/90 mb-6 md:mb-8 leading-relaxed">
+          <p className="text-base md:text-lg text-on-primary/90 mb-6 md:mb-8 leading-relaxed">
             Explore your feelings, learn how to stay calm, and find ways to feel safe and happy every day.
           </p>
-          <button onClick={scrollToCards} className="bg-white text-[#1f73d1] px-8 py-3 rounded-full font-bold shadow-md hover:bg-surface-container-lowest transition-colors w-full sm:w-auto">
+          <button onClick={scrollToCards} className="bg-on-primary text-primary px-8 py-3 rounded-full font-bold shadow-md hover:bg-surface-container-lowest transition-colors w-full sm:w-auto">
             Start Exploring
           </button>
         </div>

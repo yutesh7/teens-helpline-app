@@ -1,8 +1,8 @@
 import type {Metadata} from 'next';
-import { Quicksand } from 'next/font/google';
+import { Outfit } from 'next/font/google';
 import './globals.css';
 
-const quicksand = Quicksand({
+const outfit = Outfit({
   subsets: ['latin'],
   variable: '--font-sans',
 });
@@ -17,7 +17,7 @@ import { ThemeProvider } from "./theme-provider";
 export default function RootLayout({children}: {children: React.ReactNode}) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${quicksand.variable} font-sans antialiased bg-surface text-on-surface`} suppressHydrationWarning>
+      <body className={`${outfit.variable} font-sans antialiased bg-surface text-on-surface`} suppressHydrationWarning>
         <ThemeProvider
           attribute="class"
           defaultTheme="system"
